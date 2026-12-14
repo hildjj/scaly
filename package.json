@@ -16,8 +16,9 @@
   ],
   "author": "Joe Hildebrand <joe-github@cursive.net>",
   "license": "MIT",
-  "packageManager": "pnpm@10.31.0",
+  "packageManager": "pnpm@12.27.0",
   "devDependencies": {
-    "hostlocal": "2.4.1"
+    "@cto.af/ncurc": "~0.0.3",
+    "hostlocal": "3.0.3"
   }
 }
